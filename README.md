@@ -17,8 +17,8 @@ Hourly weather data for Berlin, Germany, including:
 ---
 
 ## 📁 Project Structure
-
-project/
+```
+ETLProject/
 ├── data/
 │   ├── raw/
 │   │   └── raw_weather.csv
@@ -29,7 +29,7 @@ project/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 ---
 
 ## 🚀 How to Run the Project
